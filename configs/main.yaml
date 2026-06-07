@@ -1,0 +1,17 @@
+protocols:
+  - ftsa_fixed
+  - ftsa_adaptive
+  - ftsa_grouped
+  - secagg
+
+n_list: [50, 100, 300, 600]
+m_list: [10000, 100000]
+p_list: [0.0, 0.1, 0.3, 0.5]
+S_star: 0.99
+g_list: [null, 50, 100]
+repeats: 3
+seed: 12345
+
+energy:
+  P_cpu_watt: 15
+  e_tx_J_per_byte: 1.0e-7
